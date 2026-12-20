@@ -1,0 +1,80 @@
+[
+  {
+    "item_id": "T4_BAG",
+    "city": "Bridgewatch",
+    "quality": 1,
+    "sell_price_min": 3677,
+    "sell_price_min_date": "2026-12-19T19:05:00",
+    "sell_price_max": 3688,
+    "sell_price_max_date": "2026-12-19T19:05:00",
+    "buy_price_min": 1,
+    "buy_price_min_date": "2026-12-19T19:05:00",
+    "buy_price_max": 2583,
+    "buy_price_max_date": "2026-12-19T19:05:00"
+  },
+  {
+    "item_id": "T4_BAG",
+    "city": "Caerleon",
+    "quality": 1,
+    "sell_price_min": 5147,
+    "sell_price_min_date": "2026-12-19T21:30:00",
+    "sell_price_max": 5287,
+    "sell_price_max_date": "2026-12-19T21:30:00",
+    "buy_price_min": 0,
+    "buy_price_min_date": "0001-01-01T00:00:00",
+    "buy_price_max": 0,
+    "buy_price_max_date": "0001-01-01T00:00:00"
+  },
+  {
+    "item_id": "T4_BAG",
+    "city": "Black Market",
+    "quality": 1,
+    "sell_price_min": 0,
+    "sell_price_min_date": "0001-01-01T00:00:00",
+    "sell_price_max": 0,
+    "sell_price_max_date": "0001-01-01T00:00:00",
+    "buy_price_min": 3476,
+    "buy_price_min_date": "2026-12-20T01:00:00",
+    "buy_price_max": 4424,
+    "buy_price_max_date": "2026-12-20T01:00:00"
+  },
+  {
+    "item_id": "T4_BAG",
+    "city": "Martlock",
+    "quality": 1,
+    "sell_price_min": 0,
+    "sell_price_min_date": "0001-01-01T00:00:00",
+    "sell_price_max": 0,
+    "sell_price_max_date": "0001-01-01T00:00:00",
+    "buy_price_min": 4,
+    "buy_price_min_date": "2026-12-19T22:25:00",
+    "buy_price_max": 2627,
+    "buy_price_max_date": "2026-12-19T22:25:00"
+  },
+  {
+    "item_id": "T4_ORE",
+    "city": "Bridgewatch",
+    "quality": 1,
+    "sell_price_min": 160,
+    "sell_price_min_date": "2026-12-20T01:05:00",
+    "sell_price_max": 211,
+    "sell_price_max_date": "2026-12-20T01:05:00",
+    "buy_price_min": 2,
+    "buy_price_min_date": "2026-12-20T01:05:00",
+    "buy_price_max": 93,
+    "buy_price_max_date": "2026-12-20T01:05:00"
+  },
+  {
+    "item_id": "T4_ORE",
+    "city": "Fort Sterling",
+    "quality": 1,
+    "sell_price_min": 178,
+    "sell_price_min_date": "2026-12-19T20:20:00",
+    "sell_price_max": 178,
+    "sell_price_max_date": "2026-12-19T20:20:00",
+    "buy_price_min": 0,
+    "buy_price_min_date": "0001-01-01T00:00:00",
+    "buy_price_max": 0,
+    "buy_price_max_date": "0001-01-01T00:00:00"
+  }
+]
